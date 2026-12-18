@@ -1,7 +1,8 @@
 'use client';
-import { JSX } from 'react';
+import React, { JSX } from 'react';
 import { Page } from '@sitecore-content-sdk/nextjs';
-import SitecoreHead from 'src/SitecoreHead';
+import Scripts from 'src/Scripts';
+import SitecoreStyles from 'components/content-sdk/SitecoreStyles';
 import LayoutPlaceholders from 'src/LayoutPlaceholders';
 import componentMap from '.sitecore/component-map.client';
 
@@ -24,7 +25,8 @@ const LayoutClient = ({ page }: LayoutClientProps): JSX.Element => {
 
   return (
     <>
-      <SitecoreHead page={page} />
+      <Scripts />
+      <SitecoreStyles layoutData={page.layout} />
       <div className={mainClassPageEditing}>
         <LayoutPlaceholders page={page} componentMap={componentMap} />
       </div>

@@ -22,4 +22,10 @@
 .vercel
 
 # sitecore temp files
-.sitecore/
+.sitecore/*
+# except for component-map
+!.sitecore/component-map.ts
+!.sitecore/component-map.client.ts
+!.sitecore/import-map.ts
+!.sitecore/import-map.server.ts
+!.sitecore/import-map.client.ts

@@ -29,30 +29,23 @@ export default function GlobalError() {
     loadErrorPage();
   }, []);
 
-  let content: React.ReactNode;
-
   if (loading) {
-    content = <div>Loading...</div>;
-  } else if (page) {
-    content = (
+    return <div>Loading...</div>;
+  }
+
+  if (page) {
+    return (
       <Providers page={page}>
         <LayoutClient page={page} />
       </Providers>
     );
-  } else {
-    content = (
-      <div style={{ padding: 10 }}>
-        <h1>500 Internal Server Error</h1>
-        <p>There is a problem with the resource you are looking for, and it cannot be displayed.</p>
-        <Link href="/">Go to the Home page</Link>
-      </div>
-    );
   }
 
-  // global-error replaces the root layout, which does not render <html>.
   return (
-    <html lang={scConfig.defaultLanguage}>
-      <body>{content}</body>
-    </html>
+    <div style={{ padding: 10 }}>
+      <h1>500 Internal Server Error</h1>
+      <p>There is a problem with the resource you are looking for, and it cannot be displayed.</p>
+      <Link href="/">Go to the Home page</Link>
+    </div>
   );
 }
