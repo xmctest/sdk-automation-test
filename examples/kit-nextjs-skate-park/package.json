@@ -24,7 +24,7 @@
   "dependencies": {
     "@sitecore-cloudsdk/core": "^0.5.1",
     "@sitecore-cloudsdk/events": "^0.5.1",
-    "@sitecore-content-sdk/nextjs": "1.6.3-canary.20261218194603",
+    "@sitecore-content-sdk/nextjs": "^1.6.3",
     "@sitecore-feaas/clientside": "^0.6.0",
     "@sitecore/components": "~2.1.0",
     "@tailwindcss/postcss": "^4.3.5",
@@ -39,7 +39,7 @@
     "tailwindcss": "^4.3.5"
   },
   "devDependencies": {
-    "@sitecore-content-sdk/cli": "1.6.1-canary.20261218194603",
+    "@sitecore-content-sdk/cli": "^1.6.0",
     "@stylistic/eslint-plugin": "^5.2.2",
     "@types/node": "^22.15.14",
     "@types/react": "^19.2.7",
