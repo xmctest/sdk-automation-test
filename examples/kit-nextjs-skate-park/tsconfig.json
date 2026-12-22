@@ -1,26 +1,21 @@
 {
   "compilerOptions": {
+    "baseUrl": ".",
     "paths": {
-      "src/*": [
-        "./src/*"
-      ],
       "components/*": [
-        "./src/components/*"
+        "src/components/*"
       ],
       "lib/*": [
-        "./src/lib/*"
+        "src/lib/*"
       ],
       "temp/*": [
-        "./src/temp/*"
+        "src/temp/*"
       ],
       "assets/*": [
-        "./src/assets/*"
+        "src/assets/*"
       ],
       ".sitecore/*": [
-        "./.sitecore/*"
-      ],
-      "sitecore.config": [
-        "./sitecore.config"
+        ".sitecore/*"
       ],
     },
     "target": "ES2017",
@@ -33,11 +28,11 @@
     "esModuleInterop": true,
     "strictFunctionTypes": false,
     "module": "esnext",
-    "moduleResolution": "bundler",
+    "moduleResolution": "node",
     "allowSyntheticDefaultImports": true,
     "resolveJsonModule": true,
     "isolatedModules": true,
-    "jsx": "react-jsx",
+    "jsx": "preserve",
     "incremental": true,
     "plugins": [
       {
@@ -45,6 +40,6 @@
       }
     ],
   },
-  "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts", ".next/dev/types/**/*.ts"],
+  "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts"],
   "exclude": ["node_modules"]
 }
